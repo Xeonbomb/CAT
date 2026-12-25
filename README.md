@@ -1,14 +1,14 @@
 # CAT's Insurance Journey
 
 A browser-based Property & Casualty learning adventure for Kansas, and a **harder sequel** to
-[BAT's Insurance Adventure](https://github.com/BranamOps/BAT). CAT is a backyard alley cat from the
+[BAT's Insurance Adventure](https://github.com/Xeonbomb/BAT). CAT is a backyard alley cat from the
 country who survived on human scraps and made it through every winter on what people left behind.
 Other cats tested her along the way — not with claws, but with insurance knowledge. For a long time
 her only goal was survival, until the day she saw the red car and decided she would leave with it.
 
-**Play online:** <https://branamops.github.io/CAT/>
+**Play online:** <https://Xeonbomb.github.io/CAT/>
 
-**Source repository:** <https://github.com/BranamOps/CAT>
+**Source repository:** <https://github.com/Xeonbomb/CAT>
 
 ## Meet CAT
 
